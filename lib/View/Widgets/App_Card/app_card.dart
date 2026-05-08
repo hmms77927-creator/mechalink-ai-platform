@@ -34,3 +34,25 @@ class CustomCard extends StatelessWidget {
     );
   }
 }
+
+
+// Dotcard
+class Dotcard extends StatelessWidget {
+  final String text;
+  final IconData icon;
+  const Dotcard({super.key, required this.text, required this.icon});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        Container(
+          child: Icon(icon),
+        ),
+        Container(
+          child: Text(text,style: TextStyle(color: AppColors.black),),
+        )
+      ],
+    );
+  }
+}

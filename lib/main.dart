@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:mechalink/View/Registration_Technician/intro_signin.dart';
+import 'package:mechalink/View/Technician%20Profile/dots.dart';
 import 'package:mechalink/View/Technician%20Profile/technician_profile.dart';
 
 import 'View/Clientortechnician/clientortechnician.dart';
@@ -20,7 +21,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: TechnicianProfile (),
+      home: Dots (),
     );
   }
 }

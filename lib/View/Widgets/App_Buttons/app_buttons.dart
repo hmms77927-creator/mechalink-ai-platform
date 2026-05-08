@@ -34,4 +34,26 @@ class Textbuttons extends StatelessWidget {
   }
 }
 
+// Customicontextbutton
+class Customicontextbutton extends StatelessWidget {
+  final String text;
+  final IconData icon;
+  final VoidCallback onPressed;
+  final Color color;
+  final Color colors;
+  final Color colo;
+  const Customicontextbutton({super.key, required this.text, required this.icon, required this.onPressed, required this.color, required this.colors, required this.colo});
 
+  @override
+  Widget build(BuildContext context) {
+    return TextButton.icon(
+        style: TextButton.styleFrom(
+          backgroundColor: color,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadiusGeometry.circular(12),
+            side: BorderSide(color: colors, width: 1),
+          )
+        ),
+        onPressed: onPressed, label:Text(text,style: TextStyle(color: colo,fontSize: 13,),),icon: Icon(icon),);
+  }
+}

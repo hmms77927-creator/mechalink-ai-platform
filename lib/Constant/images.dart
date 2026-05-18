@@ -3,6 +3,8 @@ class AppImages {
   static const String splash = "assets/images/screen.png";
   static const String logo = "assets/images/mechalink_ai_logo.png";
   static const String profile = "assets/images/images 1.png";
+  static const String home1= "assets/images/ho_1.png";
+  static const String happypic="assets/images/Group 33650.png";
 }
 
 

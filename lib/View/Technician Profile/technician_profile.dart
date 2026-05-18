@@ -46,7 +46,6 @@ class _TechnicianProfileState extends State<TechnicianProfile> {
                 ),
               ],
             ),
-
             const SizedBox(height: 10),
             HeaderContainer(
               text: 'Juan Dela Cruz',

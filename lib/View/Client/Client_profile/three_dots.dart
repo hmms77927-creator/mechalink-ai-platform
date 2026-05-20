@@ -14,6 +14,11 @@ class _ThreeDotsState extends State<ThreeDots> {
     return Scaffold(
       backgroundColor:AppColors.screencolor ,
       appBar: AppBar(title: Text('Profile',style: TextStyle(color: AppColors.black,fontSize: 16,fontWeight: FontWeight.w600),),),
+   body: Column(
+     children: [
+
+     ],
+   ),
     );
   }
 }

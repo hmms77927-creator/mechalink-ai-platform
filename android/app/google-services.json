@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794994964366",
+    "project_id": "mechanic-fbe6c",
+    "storage_bucket": "mechanic-fbe6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794994964366:android:d13414dc3aed21874196df",
+        "android_client_info": {
+          "package_name": "com.example.mechalink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD66WWSSaZaxKbckywlCwtYEFk3FPkg4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
